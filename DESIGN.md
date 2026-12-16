@@ -1,0 +1,3 @@
+# Chinese Learning Assistant
+
+Operate within the Anki desktop reviewer. Keep the user's attention on Mandarin. Put reviewed vocabulary first, details one selection away, and statistics in a separate view. Preserve the Anki pattern of stable navigation, a scrolling study area and a bottom action bar. Use the system UI font, larger Chinese text, flat neutral surfaces, hairline dividers and blue for navigation or selection. Use red and green only where a word or response has status. Pair color with labels. Reduce the width of prose, keep the word table aligned, and stack reference material on narrow windows. Use native page controls, clear focus, and no decorative animation. The add-on is an English interface. Standard Anki cards for phones use a separate template.
